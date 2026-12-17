@@ -3,26 +3,46 @@ Projeto educacional da DIO desenvolvido em Python e Windows 11, simulando o func
 
 ________________________________________
 Sumário
-•	1. Sobre o projeto
-•	2. Objetivos
-•	3. Ambiente de desenvolvimento
-•	4. Ferramentas e arquivos utilizados
-•	5. Projeto 1 — Keylogger
-o	Etapa 1 — Captura das teclas
-o	Etapa 2 — Registro em arquivo
-o	Etapa 3 — Envio por e-mail
-o	Etapa 4 — Validação
-•	6. Projeto 2 — Ransomware
-o	Etapa 1 — Preparação dos arquivos
-o	Etapa 2 — Criptografia
-o	Etapa 3 — Geração da chave
-o	Etapa 4 — Descriptografia
-o	Etapa 5 — Validação
-•	7. Resumo dos resultados
-•	8. Recomendações de segurança
-•	9. Estrutura do repositório
-•	10. Conclusão
-•	Referências
+
+1. Sobre o projeto
+
+2. Objetivos
+
+3. Ambiente de desenvolvimento
+
+4. Ferramentas e arquivos utilizados
+
+5. Projeto 1 — Keylogger
+
+Etapa 1 — Captura das teclas
+
+Etapa 2 — Registro em arquivo
+
+Etapa 3 — Envio por e-mail
+
+Etapa 4 — Validação
+
+6. Projeto 2 — Ransomware
+
+Etapa 1 — Preparação dos arquivos
+
+Etapa 2 — Criptografia
+
+Etapa 3 — Geração da chave
+
+Etapa 4 — Descriptografia
+
+Etapa 5 — Validação
+
+7. Resumo dos resultados
+
+8. Recomendações de segurança
+
+9. Estrutura do repositório
+
+10. Conclusão
+
+Referências
 
 ________________________________________
 1. Sobre o projeto
