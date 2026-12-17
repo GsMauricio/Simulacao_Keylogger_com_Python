@@ -23,6 +23,7 @@ o	Etapa 5 — Validação
 •	9. Estrutura do repositório
 •	10. Conclusão
 •	Referências
+
 ________________________________________
 1. Sobre o projeto
 Este projeto apresenta a implementação de dois experimentos educacionais utilizando Python para simular comportamentos associados a malwares: Keylogger e Ransomware.
