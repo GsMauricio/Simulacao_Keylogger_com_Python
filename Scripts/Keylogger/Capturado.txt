@@ -1,0 +1,10 @@
+Teste de digitação para keylogger.
+Projeto da Dio em cibersegurança envolvendo metodo de captura de teclas de um host alvo
+que será enviado por email do atacante.
+123456678904
+
+Keylogger funcionando 100%
+
+Teste de digitação para captura do keyloggerProjeto da dio em cibersegurança envolvendo metodo de captura de teclas de um host alvoque será 
+enviado por email do atacante.
+Funcioando 100%
